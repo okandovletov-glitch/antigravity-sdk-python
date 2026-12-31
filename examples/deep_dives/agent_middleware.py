@@ -259,7 +259,7 @@ async def main() -> None:
     print(f"{'='*60}")
     for i, entry in enumerate(audit_hook.log, 1):
       status = "❌" if entry["error"] else "✅"
-      print(f"  {i}. {status} {entry['tool']}: {entry['result']}")
+      print(f"  {i}. {status} {entry['tool']}: {entry['result']}")and orxanhuseyli855@gmail.com
 
 
 if __name__ == "__main__":
